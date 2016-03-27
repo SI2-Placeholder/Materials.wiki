@@ -11,11 +11,11 @@ The "essential" knowledge and skills can vary from person to person and from pro
 Here is a non-exhaustive list of knowledge of skills:
 
 * Basic: 
-+ version control
-+ unit test
-+ coding style (including, but not limited to, naming convention, commenting)
-+ documentation (content and tools)
+- version control
+- unit test
+- coding style (including, but not limited to, naming convention, commenting)
+- documentation (content and tools)
 
 * Intermediate:
-+ Linux system administration
-+ Script (choose one from Python, Perl, or Shell)
+- Linux system administration
+- Script (choose one from Python, Perl, or Shell)
