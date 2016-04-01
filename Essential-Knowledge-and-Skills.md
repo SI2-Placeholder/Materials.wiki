@@ -8,3 +8,60 @@ The "essential" knowledge and skills can vary from person to person and from pro
 
 * Specific: Maybe useful for many projects but not necessarily for every project. OpenCV and OpenMP belong here.
 
+# **Examples of materials to support acquisition of basic knowledge:**
+
+* [Version Control with GIT](http://swcarpentry.github.io/git-novice/)
+
+* Some introductory programming materials, such as:
+
+* * [Programming with Python](http://swcarpentry.github.io/python-novice-inflammation/)
+
+* * [Programming with R](http://swcarpentry.github.io/r-novice-inflammation/)
+
+* * [Programming with Matlab](http://swcarpentry.github.io/matlab-novice-inflammation/)
+
+* Introduction to Data Analysis (some basic statistics)
+
+
+# **Examples of materials to support acquisition of intermediate knowledge:**
+
+* [The Unix Shell](http://swcarpentry.github.io/shell-novice/)
+
+* [Databases and SQL](http://swcarpentry.github.io/sql-novice-survey/)
+
+* [From spreadsheets to database](http://swcarpentry.github.io/capstone-novice-spreadsheet-biblio/)
+
+* Linux for Dummies
+
+* Getting started with AWS
+
+* Getting started with XSede
+
+* An Introduction to Hadoop
+
+* Machine Learning for data scientists
+
+* Software engineering: writing reusable code
+
+* What is data provenance and why do you need it
+
+* Data visualization
+
+* Doxygen
+
+# **Examples of materials to support acquisition of expert knowledge:**
+
+* Using Jenkins
+
+* MPI
+
+* GPU Programming
+
+* Using weka for machine learning
+
+
+
+
+
+
+
